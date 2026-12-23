@@ -4,8 +4,8 @@ import { expect, userEvent } from 'storybook/test';
 import { RacSegmented } from '../src';
 
 const options = [
-  { value: 'skill', label: 'Skill', description: 'Drops as in a first playthrough, plus a bolt multiplier for kills without taking a hit.' },
-  { value: 'classic', label: 'Classic', description: "Retail's doubled drops in Challenge Mode." },
+  { value: 'skill', label: 'Skill', description: "A bolt multiplier that rises with enemies killed and resets when you're hit." },
+  { value: 'classic', label: 'Classic', description: 'All bolt drops are doubled.' },
 ];
 
 const meta = {

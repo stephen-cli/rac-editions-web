@@ -37,18 +37,18 @@ export const EDITION_COPY: Record<string, EditionCopy> = {
     features: [
       {
         switch: 'charge_boots', icon: 'boots', name: 'Charge Boots',
-        text: "Going Commando's dash on a double tap of R1, unlocked by a cheat in Challenge Mode.",
-        detail: "Going Commando's dash on a double tap of R1, unlocked by a move-combo cheat in Challenge Mode.",
+        text: "Going Commando's equippable gadget, unlocked by a cheat in Challenge Mode.",
+        detail: "Going Commando's equippable gadget, unlocked by a cheat in Challenge Mode.",
       },
       {
         switch: 'strafing', icon: 'strafe', name: 'Strafing',
-        text: "L2 and R2 strafe, with Going Commando's flips and backpedal.",
-        detail: "L2 and R2 strafe, with Going Commando's flips and backpedal. Players can still turn it off on the in-game Controls page.",
+        text: 'Ratchet moves facing the camera while strafing, for easier aim with ranged weapons.',
+        detail: "Ratchet moves facing the camera while strafing, for easier aim with ranged weapons. Off by default: turn it on in the game's settings.",
       },
       {
         switch: 'quick_select_pages', icon: 'pages', name: 'Quick Select pages',
-        text: 'Three rings, switched with R1 and L1.',
-        detail: "Three Quick Select rings, switched with R1 and L1. Off keeps retail's single ring.",
+        text: 'Three Quick Select rings.',
+        detail: "Three Quick Select rings. Off keeps retail's single ring.",
       },
       { icon: 'pause', name: 'Quick Select pause', text: 'The action pauses while the ring is held open.' },
       { icon: 'wide', name: '16:9 widescreen', text: 'Levels, menus, cutscenes and the title screen.' },
@@ -62,13 +62,13 @@ export const EDITION_COPY: Record<string, EditionCopy> = {
     economy: {
       skill: {
         label: 'Skill',
-        text: 'Drops as in a first playthrough, plus a bolt multiplier for kills without taking a hit.',
-        short: 'Skill: first-playthrough drops and a bolt multiplier for kills without taking a hit.',
+        text: "A bolt multiplier that rises with enemies killed and resets when you're hit.",
+        short: "Skill: a bolt multiplier that rises with kills and resets when you're hit.",
       },
       classic: {
         label: 'Classic',
-        text: "Retail's doubled drops in Challenge Mode.",
-        short: "Classic: retail's doubled drops.",
+        text: 'All bolt drops are doubled.',
+        short: 'Classic: all bolt drops are doubled.',
       },
     },
   },
