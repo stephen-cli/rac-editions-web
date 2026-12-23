@@ -43,7 +43,7 @@ export const EDITION_COPY: Record<string, EditionCopy> = {
       {
         switch: 'strafing', icon: 'strafe', name: 'Strafing',
         text: 'Ratchet moves facing the camera while strafing, for easier aim with ranged weapons.',
-        detail: "Ratchet moves facing the camera while strafing, for easier aim with ranged weapons. Off by default: turn it on in the game's settings.",
+        detail: "Ratchet moves facing the camera while strafing, for easier aim with ranged weapons. It needs to be enabled in the in-game settings.",
       },
       {
         switch: 'quick_select_pages', icon: 'pages', name: 'Quick Select pages',
